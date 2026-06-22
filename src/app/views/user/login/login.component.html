@@ -1,0 +1,50 @@
+<section class="login" [formGroup]="loginForm">
+  <div class="container">
+    <div class="auth-form">
+      <div class="auth-title">Войти в личный кабинет</div>
+      <div class="auth-inputs">
+        <div class="auth-input">
+          <input type="text" class="input"
+                 [ngStyle]="{ 'border-color': email?.invalid && (email?.touched || email?.dirty) ? '#BF0303' : '' }"
+                 placeholder="Электронная почта" formControlName="email">
+          <div *ngIf="email?.invalid && (email?.dirty || email?.touched)">
+            <div class="error-message" *ngIf="email?.errors?.['required']">Поле обязательно для заполнения.</div>
+            <div class="error-message" *ngIf="email?.errors?.['email']">Введите корректный адрес электронной почты.
+            </div>
+          </div>
+        </div>
+        <div class="auth-input">
+
+          <div class="password-input">
+            <input [type]="hide ? 'password' :'text'" class="input"
+                   [ngStyle]="{ 'border-color': password?.invalid && (password?.touched || password?.dirty) ? '#BF0303' : '' }"
+                   placeholder="Пароль" formControlName="password">
+
+            <button mat-icon-button type="button"  class="toggle-password" (click)="hide = !hide" [attr.aria-label]="'Hide password'" [attr.aria-pressed]="hide">
+              <mat-icon>{{hide ? 'visibility_off' : 'visibility'}}</mat-icon>
+            </button>
+          </div>
+
+          <div *ngIf="password?.invalid && (password?.dirty || password?.touched)">
+            <div class="error-message" *ngIf="password?.errors?.['required']">Поле обязательно для заполнения.</div>
+            <div class="error-message" *ngIf="password?.errors?.['password']">Введите корректный пароль.
+            </div>
+          </div>
+        </div>
+        <div class="auth-checkbox">
+          <input type="checkbox" id="remember" formControlName="rememberMe">
+          <label for="remember">Запомнить меня</label>
+        </div>
+      </div>
+      <div class="auth-button">
+        <button class="button" [disabled]="loginForm.invalid" (click)="login()">Войти</button>
+      </div>
+      <div class="auth-link">
+        Нет аккаунта? <a routerLink="/signup">Пройдите регистрацию</a>
+      </div>
+    </div>
+    <div class="page-image">
+      <img src="/assets/images/page/login.png" alt="Login">
+    </div>
+  </div>
+</section>

@@ -1,0 +1,68 @@
+@import "../../../../assets/styles/variables";
+
+header.header {
+  padding: 40px 0;
+
+  .container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    .header-menu {
+      display: flex;
+      align-items: center;
+      font-family: 'Montserrat', sans-serif;
+      font-style: normal;
+      font-weight: 500;
+
+      nav ul {
+        margin: 0;
+        padding: 0;
+        display: flex;
+        gap: 30px;
+
+        li {
+          list-style: none;
+        }
+
+        a {
+          font-size: 16px;
+          color: $base-text-color;
+          text-decoration: none;
+          cursor: pointer;
+
+          &.active {
+            color: $accent-color;
+          }
+        }
+      }
+    }
+
+    .header-phone {
+      font-family: 'Montserrat', sans-serif;
+      font-style: normal;
+      font-weight: 500;
+      font-size: 16px;
+      color: $accent-color;
+      text-decoration: none;
+    }
+
+    .header-actions {
+      a {
+        display: flex;
+        align-items: center;
+        font-family: 'Montserrat', sans-serif;
+        font-style: normal;
+        font-weight: 500;
+        font-size: 16px;
+        color: $base-text-color;
+        text-decoration: none;
+        cursor: pointer;
+
+        span {
+          margin-left: 7px;
+        }
+      }
+    }
+  }
+}

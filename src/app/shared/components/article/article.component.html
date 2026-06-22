@@ -1,0 +1,8 @@
+<div class="article" *ngIf="article">
+  <div class="article-category">{{article.category}}</div>
+  <div class="article-image" style="background-image: url({{serverStaticPath + article.image}})"></div>
+  <div class="article-title">{{article.title | cutText}}</div>
+  <div class="article-description">{{article.description | cutText: 200}}
+  </div>
+  <a [routerLink]="['/article/' + article.url]" class="article-detail">Читать дальше</a>
+</div>

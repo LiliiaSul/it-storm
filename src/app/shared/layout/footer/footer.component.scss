@@ -1,0 +1,96 @@
+@import "../../../../assets/styles/variables";
+
+footer.footer {
+  padding-top: 40px;
+  padding-bottom: 54px;
+  background-color: #B9D5FD;
+
+  .container {
+    display: flex;
+    flex-direction: column;
+
+    .footer-header {
+      display: flex;
+      align-items: center;
+      margin-bottom: 40px;
+
+      .footer-menu {
+        display: flex;
+        align-items: center;
+        margin-left: 40px;
+
+        nav ul {
+          margin: 0;
+          padding: 0;
+          display: flex;
+          gap: 30px;
+
+          li {
+            list-style: none;
+          }
+
+          a {
+            font-size: 16px;
+            color: $base-text-color;
+            text-decoration: none;
+            cursor: pointer;
+
+            &.active {
+              color: $accent-color;
+            }
+          }
+        }
+      }
+    }
+
+    .footer-contacts {
+      display: flex;
+      column-gap: 60px;
+      margin-bottom: 6px;
+
+      .footer-contact {
+        width: 253px;
+
+        .footer-contact-head {
+          font-family: 'Montserrat', sans-serif;
+          font-style: normal;
+          font-weight: 500;
+          font-size: 16px;
+          color: $accent-color;
+          margin-bottom: 10px;
+        }
+
+        .footer-contact-info {
+          font-size: 16px;
+          line-height: 130%;
+          color: $base-text-color;
+        }
+
+        a {
+          text-decoration: none;
+        }
+
+        .footer-contact-social {
+          display: flex;
+          column-gap: 12px;
+        }
+
+        .footer-button {
+          padding: 10px 20px;
+          font-size: 12px;
+          margin-top: 10px;
+          font-family: 'Montserrat', sans-serif;
+          font-style: normal;
+          font-weight: 500;
+        }
+      }
+    }
+
+    .footer-rights {
+      font-size: 16px;
+      color: $accent-color;
+    }
+  }
+}
+
+

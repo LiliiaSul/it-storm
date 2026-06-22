@@ -1,0 +1,82 @@
+@import "../../../../assets/styles/variables";
+
+.blog-filter {
+  border-radius: 5px;
+  font-size: 16px;
+  width: 148px;
+  min-width: 148px;
+  box-sizing: border-box;
+  cursor: pointer;
+  position: relative;
+  color: $base-text-color;
+
+  &.open {
+    width: 257px;
+    min-width: 257px;
+  }
+
+  .blog-filter-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 0 12px 23px;
+  }
+
+  &.open .blog-filter-head {
+    background-color: #B9D5FD;
+    border-radius: 5px 5px 0 0;
+    padding-right: 23px;
+  }
+
+  .blog-filter-body {
+    position: absolute;
+    width: 100%;
+    z-index: 3;
+    display: none;
+    border: 2px solid #B9D5FD;
+    border-radius: 0 0 5px 5px;
+    padding: 12px 23px;
+    background-color: #FFFFFF;
+
+
+    .blog-filter-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      cursor: pointer;
+      color: #BEBEBE;
+      margin-bottom: 14px;
+
+
+      &:last-child {
+        margin-bottom: 0;
+      }
+
+      .checkbox-input {
+        appearance: none;
+        position: relative;
+        width: 14px;
+        height: 14px;
+        background-image: url("/assets/images/page/plus.png");
+        background-repeat: no-repeat;
+        background-position: center;
+      }
+
+      .checkbox-input:checked {
+        background-image: url("/assets/images/page/minus.png");
+        background-repeat: no-repeat;
+        background-position: center;
+      }
+
+      &:has(.checkbox-input:checked) {
+        color: $base-text-color;
+      }
+    }
+  }
+
+  &.open .blog-filter-body {
+    display: block;
+  }
+}
+
+

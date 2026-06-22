@@ -1,0 +1,248 @@
+@import "../../../../assets/styles/variables";
+@import "../../../../assets/styles/mixins";
+
+.detail {
+  padding-top: 80px;
+  padding-bottom: 120px;
+
+  .detail-header {
+    display: flex;
+    margin-bottom: 60px;
+
+    .detail-header-blog {
+      font-size: 16px;
+      color: #B9D5FD;
+    }
+
+    .detail-header-spacer {
+      color: #B9D5FD;
+      margin-left: 8px;
+      margin-right: 8px;
+    }
+
+    .detail-header-title {
+      font-family: 'Montserrat', sans-serif;
+      font-style: normal;
+      font-weight: 500;
+      font-size: 16px;
+      color: $accent-color;
+    }
+  }
+
+  .detail-info-block {
+    display: grid;
+    grid-template-columns: 818px 1fr;
+    column-gap: 130px;
+
+    ::ng-deep .detail-text {
+
+      h1 {
+        @include head-lora-38;
+        margin-bottom: 40px;
+        //width: 607px;
+
+        + p {
+          font-size: 20px;
+          line-height: 130%;
+          color: $accent-color;
+          //width: 607px;
+        }
+      }
+
+      p {
+        font-size: 14px;
+        line-height: 130%;
+        color: $base-text-color;
+        margin-bottom: 20px;
+        width: 818px;
+      }
+
+      h3 {
+        font-family: 'Montserrat', sans-serif;
+        font-style: normal;
+        font-weight: 500;
+        font-size: 20px;
+        line-height: 130%;
+        color: $accent-color;
+        margin-top: 20px;
+      }
+
+      ul {
+        padding-left: 20px;
+        margin-bottom: 20px;
+
+        li {
+          font-size: 14px;
+          line-height: 130%;
+          color: $base-text-color;
+        }
+      }
+
+      ol {
+        padding-left: 20px;
+        margin-bottom: 20px;
+
+        li {
+          font-size: 14px;
+          line-height: 130%;
+          color: $base-text-color;
+        }
+      }
+    }
+
+    .related-articles {
+
+      .related-articles-title {
+        font-size: 26px;
+        color: $accent-color;
+        margin-bottom: 20px;
+      }
+
+      article {
+        margin-bottom: 60px;
+
+        &:last-child {
+          margin-bottom: 0;
+        }
+      }
+    }
+  }
+
+
+  .detail-share-article {
+    display: flex;
+    align-items: center;
+
+    .detail-share-article-title {
+      font-family: 'Montserrat', sans-serif;
+      font-style: normal;
+      font-weight: 500;
+      font-size: 14px;
+      color: $accent-color;
+      margin-right: 19px;
+    }
+
+    .detail-social {
+      display: flex;
+      column-gap: 13px;
+    }
+  }
+
+  .comments {
+    padding-top: 120px;
+    font-size: 14px;
+    line-height: 130%;
+    color: $base-text-color;
+
+
+    .comments-title {
+      @include head-lora-38;
+      margin-bottom: 20px;
+    }
+
+    .comment-not-auth {
+      margin-bottom: 60px;
+
+      a {
+        text-decoration: none;
+        color: $accent-color;
+      }
+    }
+
+    .no-comments {
+      margin-bottom: 40px;
+    }
+
+    .comment-auth {
+      display: flex;
+      flex-direction: column;
+
+      textarea {
+        box-sizing: border-box;
+        width: 818px;
+        height: 248px;
+        resize: none;
+      }
+
+      button.button {
+        margin-top: 20px;
+        width: 422px;
+      }
+
+      + .comments-info {
+        margin-top: 60px;
+      }
+    }
+
+    .comments-info {
+      display: flex;
+      flex-direction: column;
+      margin-bottom: 40px;
+
+
+      &:last-child {
+        margin-bottom: 0;
+      }
+
+      .comments-info-head {
+        display: flex;
+        align-items: center;
+        column-gap: 26px;
+        margin-bottom: 15px;
+
+        .user-info {
+          font-family: 'Montserrat', sans-serif;
+          font-style: normal;
+          font-weight: 600;
+
+          .user-info-name {
+            font-size: 18px;
+            color: $accent-color;
+            margin-bottom: 10px;
+          }
+
+          .user-info-date {
+            font-size: 14px;
+            color: #BEBEBE;
+          }
+        }
+      }
+
+      .comments-text {
+        width: 854px;
+        margin-bottom: 39px;
+      }
+
+      .comments-reaction {
+        display: flex;
+        align-items: center;
+        column-gap: 15px;
+        cursor: pointer;
+
+        .reaction-item {
+          display: flex;
+          align-items: center;
+          column-gap: 3px;
+
+          //&.active {
+          //  color: $accent-color;
+          //}
+        }
+      }
+    }
+
+    .comments-add {
+      margin-top: 60px;
+      display: flex;
+      text-decoration: none;
+      align-items: center;
+      column-gap: 10px;
+      font-family: 'Montserrat', sans-serif;
+      font-style: normal;
+      font-weight: 500;
+      font-size: 20px;
+      color: $accent-color;
+      cursor: pointer;
+    }
+  }
+}

@@ -1,0 +1,91 @@
+@import "../../../../assets/styles/mixins";
+@import "../../../../assets/styles/variables";
+
+.blog {
+  padding-top: 80px;
+  padding-bottom: 120px;
+
+  .blog-title {
+    @include head-lora-38;
+    margin-bottom: 40px;
+  }
+
+  .blog-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    margin-bottom: 20px;
+
+    .blog-applied-filters {
+      display: flex;
+      flex-wrap: wrap;
+
+      .blog-applied-filter {
+        border: 2px solid $accent-color;
+        border-radius: 5px;
+        font-size: 16px;
+        line-height: 130%;
+        color: $accent-color;
+        padding: 8px 20px;
+        display: flex;
+        align-items: center;
+        margin-right: 20px;
+        margin-bottom: 20px;
+
+        a {
+          text-decoration: none;
+          cursor: pointer;
+          display: flex;
+          margin-left: 8px;
+        }
+      }
+    }
+  }
+
+  .blog-articles {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 40px 24px;
+  }
+}
+
+.pagination {
+  padding-top: 60px;
+  padding-bottom: 120px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  .pagination-arrow {
+    cursor: pointer;
+  }
+
+  .pagination-pages {
+    margin-left: 40px;
+    margin-right: 40px;
+    display: flex;
+    align-items: center;
+
+    .pagination-page {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-right: 20px;
+      text-decoration: none;
+      cursor: pointer;
+      font-size: 20px;
+      color: $base-text-color;
+      width: 28px;
+      height: 46px;
+
+      &.active {
+        color: #B9D5FD;
+      }
+
+      &:last-child {
+        margin-right: 0;
+      }
+    }
+  }
+
+}

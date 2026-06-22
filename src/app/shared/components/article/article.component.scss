@@ -1,0 +1,52 @@
+@import "../../../../assets/styles/variables";
+
+.article {
+  width: 292px;
+  height: 571px;
+  box-sizing: border-box;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+
+  .article-category {
+    position: absolute;
+    padding: 10px 18px;
+    top: 10px;
+    right: 9px;
+    background: #FFFFFF;
+    border-radius: 5px;
+    font-size: 11px;
+    color: $accent-color;
+  }
+
+  .article-image {
+    width: 291px;
+    height: 291px;
+    background-size: cover;
+    background-position: center;
+  }
+
+  .article-title {
+    font-family: 'Montserrat', sans-serif;
+    font-style: normal;
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 130%;
+    color: $accent-color;
+    margin-bottom: 20px;
+    margin-top: 15px;
+  }
+
+  .article-description {
+    font-size: 14px;
+    line-height: 130%;
+    color: $base-text-color;
+  }
+
+  .article-detail {
+    font-size: 16px;
+    color: $accent-color;
+    cursor: pointer;
+    margin-top: auto;
+  }
+}

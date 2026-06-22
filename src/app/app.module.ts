@@ -15,6 +15,11 @@ import {CarouselModule} from "ngx-owl-carousel-o";
 import {ReactiveFormsModule} from "@angular/forms";
 import {SharedModule} from "./shared/shared.module";
 import {AuthInterceptor} from "./core/auth/auth.interceptor";
+import {IConfig, NgxMaskModule} from "ngx-mask";
+
+const maskConfig: Partial<IConfig> = {
+  validation: false,
+};
 
 @NgModule({
   declarations: [
@@ -34,7 +39,9 @@ import {AuthInterceptor} from "./core/auth/auth.interceptor";
     CarouselModule,
     SharedModule,
     BrowserAnimationsModule,
-    AppRoutingModule
+    NgxMaskModule.forRoot(maskConfig),
+    AppRoutingModule,
+    NgxMaskModule
   ],
   providers: [
     {provide: MAT_SNACK_BAR_DEFAULT_OPTIONS, useValue: {duration: 2500}},

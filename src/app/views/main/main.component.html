@@ -82,7 +82,7 @@
         </div>
       </div>
       <div class="popup-input">
-        <input type="tel" class="input"
+        <input type="tel" class="input" mask="+0 (000) 000-00-00"
                [ngStyle]="{ 'border-color': popupForm.get('phone')?.invalid && (popupForm.get('phone')?.touched || popupForm.get('phone')?.dirty) ? '#BF0303' : '' }"
                placeholder="Ваш номер телефона" formControlName="phone">
         <div

@@ -6,6 +6,15 @@
       <div class="detail-header-title">{{ article.title }}</div>
     </div>
 
+
+    <div class="detail-main-info">
+      <div class="detail-main-info-text">
+        <div class="detail-main-info-title">{{ article.title }}</div>
+        <div class="detail-main-info-description">{{ article.description }}</div>
+      </div>
+      <div class="detail-main-info-image" style="background-image: url({{serverStaticPath + article.image}})"></div>
+    </div>
+
     <div class="detail-info-block">
       <div class="detail-text" [innerHTML]="article.text"></div>
       <div class="related-articles">
@@ -99,7 +108,8 @@
           </div>
 
           <div class="reaction-item" (click)="applyDislike(comment.id)">
-            <span [ngStyle]="{'color': comment.action === 'dislike' ? '#709FDC' : ''}">{{ comment.dislikesCount }}</span>
+            <span
+              [ngStyle]="{'color': comment.action === 'dislike' ? '#709FDC' : ''}">{{ comment.dislikesCount }}</span>
             <svg *ngIf="comment.action !== 'dislike'" width="24" height="24" viewBox="0 0 24 24" fill="none"
                  xmlns="http://www.w3.org/2000/svg">
               <path
